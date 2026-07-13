@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Moonlander Layout Cheat Sheet</title>
+<style>
+  @page { size: landscape; margin: 0.3in; }
+  body { font-family: "SF Mono", "Menlo", "Consolas", monospace; font-size: 9px; margin: 0; padding: 6px; }
+  h1 { font-size: 13px; margin: 0 0 4px 0; }
+  .layer { margin-bottom: 8px; page-break-inside: avoid; }
+  .ltitle { font-size: 10px; font-weight: bold; margin: 0 0 1px 0; border-bottom: 1px solid #000; }
+  .ltitle span { font-weight: normal; font-size: 9px; }
+  table { border-collapse: collapse; }
+  td { border: 1px solid #000; min-width: 42px; height: 18px; text-align: center; padding: 1px 2px; font-size: 7.5px; white-space: nowrap; }
+  td.e { border: none; min-width: 42px; }
+  td.off { background: #ddd; color: #aaa; }
+  td.thumb { border: 2px solid #000; }
+  .halves { display: flex; gap: 20px; }
+  .hand { display: inline-block; }
+  .thumb-cluster { margin-top: 1px; }
+  .hand.left .thumb-cluster { margin-left: auto; margin-right: 0; }
+  .hand.right .thumb-cluster { margin-left: 0; }
+  .note { font-size: 7.5px; color: #666; margin-top: 3px; }
+</style>
+</head>
+<body>
+
+<h1>Moonlander Layout — Mike</h1>
+
+<!-- ===== Layer 0: Base ===== -->
+<div class="layer">
+  <div class="ltitle">Layer 0: Base <span>(default)</span></div>
+  <div class="halves">
+    <div class="hand left">
+      <table>
+        <tr><td>`</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td class="off"></td></tr>
+        <tr><td>Tab</td><td>Q</td><td>W</td><td>E</td><td>R</td><td>T</td><td class="off"></td></tr>
+        <tr><td>Esc</td><td>Gui/A</td><td>Alt/S</td><td>Ctl/D</td><td>Sft/F</td><td>G</td><td>Rep</td></tr>
+        <tr><td>LShft</td><td>Z</td><td>AGr/X</td><td>C</td><td>V</td><td>B</td></tr>
+        <tr><td>LCtrl</td><td>LAlt</td><td>LGui</td><td>LGui</td><td>Esc/L3</td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">Spc/L1</td><td class="thumb">Hypr</td></tr>
+        <tr><td class="thumb">Bsp/L2</td><td class="e"></td></tr>
+      </table>
+    </div>
+    <div class="hand right">
+      <table>
+        <tr><td class="off"></td><td>6</td><td>7</td><td>8</td><td>9</td><td>0</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>Y</td><td>U</td><td>I</td><td>O</td><td>P</td><td>Bksp</td></tr>
+        <tr><td>ARep</td><td>H</td><td>Sft/J</td><td>Ctl/K</td><td>Alt/L</td><td>Gui/;</td><td>'</td></tr>
+        <tr><td class="e"></td><td>N</td><td>M</td><td>,</td><td>AGr/.</td><td>/</td><td>RShft</td></tr>
+        <tr><td class="e"></td><td class="e"></td><td>Del/L6</td><td>←</td><td>↓</td><td>↑</td><td>→</td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">Hypr</td><td class="thumb">Ent/L4</td></tr>
+        <tr><td class="e"></td><td class="thumb">Tab/L5</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Layer 1: Nav ===== -->
+<div class="layer">
+  <div class="ltitle">Layer 1: Nav <span>(hold Space)</span></div>
+  <div class="halves">
+    <div class="hand left">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>Boot</td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>GUI</td><td>Alt</td><td>Ctrl</td><td>Shift</td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td>RAlt</td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>·</td><td>·</td><td>·</td><td class="off"></td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">·</td><td class="thumb off"></td></tr>
+        <tr><td class="thumb off"></td><td class="e"></td></tr>
+      </table>
+    </div>
+    <div class="hand right">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td>S+Ins</td><td>C+Ins</td><td>S+Del</td><td>Undo</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>←</td><td>↓</td><td>↑</td><td>→</td><td>Caps</td><td class="off"></td></tr>
+        <tr><td class="e"></td><td>Ins</td><td>Home</td><td>PgDn</td><td>PgUp</td><td>End</td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="e"></td><td>·</td><td>Del</td><td>·</td><td>·</td><td class="off"></td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">·</td><td class="thumb">Bksp</td></tr>
+        <tr><td class="e"></td><td class="thumb">Enter</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Layer 2: Mouse ===== -->
+<div class="layer">
+  <div class="ltitle">Layer 2: Mouse <span>(hold Bksp)</span></div>
+  <div class="halves">
+    <div class="hand left">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>Boot</td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>GUI</td><td>Alt</td><td>Ctrl</td><td>Shift</td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td>RAlt</td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>·</td><td>·</td><td>·</td><td class="off"></td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb off"></td><td class="thumb">·</td></tr>
+        <tr><td class="thumb">·</td><td class="e"></td></tr>
+      </table>
+    </div>
+    <div class="hand right">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td>S+Ins</td><td>C+Ins</td><td>S+Del</td><td>Undo</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>Ms←</td><td>Ms↓</td><td>Ms↑</td><td>Ms→</td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="e"></td><td>Wh←</td><td>Wh↓</td><td>Wh↑</td><td>Wh→</td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="e"></td><td>·</td><td>Btn3</td><td>·</td><td>·</td><td class="off"></td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">·</td><td class="thumb">Btn1</td></tr>
+        <tr><td class="e"></td><td class="thumb">Btn2</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Layer 3: Media ===== -->
+<div class="layer">
+  <div class="ltitle">Layer 3: Media <span>(hold Esc on row 4)</span></div>
+  <div class="halves">
+    <div class="hand left">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>Boot</td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>GUI</td><td>Alt</td><td>Ctrl</td><td>Shift</td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td>RAlt</td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>·</td><td>·</td><td>·</td><td>·</td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb off"></td><td class="thumb off"></td></tr>
+        <tr><td class="thumb off"></td><td class="e"></td></tr>
+      </table>
+    </div>
+    <div class="hand right">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>RGB⏻</td><td>RGB→</td><td>Hue+</td><td>Sat+</td><td>Brt+</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td>Prev</td><td>Vol-</td><td>Vol+</td><td>Next</td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="e"></td><td>·</td><td>Mute</td><td>·</td><td>·</td><td class="off"></td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">·</td><td class="thumb">Play</td></tr>
+        <tr><td class="e"></td><td class="thumb">Stop</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Layer 4: Num ===== -->
+<div class="layer">
+  <div class="ltitle">Layer 4: Num <span>(hold Enter)</span></div>
+  <div class="halves">
+    <div class="hand left">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>[</td><td>7</td><td>8</td><td>9</td><td>]</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>+</td><td><b>1</b></td><td><b>2</b></td><td><b>3</b></td><td>=</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>*</td><td>4</td><td>5</td><td>6</td><td>/</td></tr>
+        <tr><td class="off"></td><td>·</td><td>·</td><td>,</td><td>.</td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">0</td><td class="thumb">·</td></tr>
+        <tr><td class="thumb">-</td><td class="e"></td></tr>
+      </table>
+    </div>
+    <div class="hand right">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td>Boot</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td>Shift</td><td>Ctrl</td><td>Alt</td><td>GUI</td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="off"></td><td class="off"></td><td class="off"></td><td>RAlt</td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="e"></td><td>·</td><td class="off"></td><td>·</td><td>·</td><td class="off"></td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">·</td><td class="thumb">·</td></tr>
+        <tr><td class="e"></td><td class="thumb off"></td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Layer 5: Sym ===== -->
+<div class="layer">
+  <div class="ltitle">Layer 5: Sym <span>(hold Tab)</span></div>
+  <div class="halves">
+    <div class="hand left">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>`</td><td>[</td><td>]</td><td>&lt;</td><td>&gt;</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>!</td><td><b>(</b></td><td><b>)</b></td><td><b>=</b></td><td>&amp;</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>|</td><td>{</td><td>}</td><td>_</td><td>\</td></tr>
+        <tr><td class="off"></td><td>·</td><td>·</td><td>·</td><td>-</td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">~</td><td class="thumb">#</td></tr>
+      </table>
+    </div>
+    <div class="hand right">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td>Boot</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td>Shift</td><td>Ctrl</td><td>Alt</td><td>GUI</td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="off"></td><td class="off"></td><td class="off"></td><td>RAlt</td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="e"></td><td>·</td><td class="off"></td><td>·</td><td>·</td><td class="off"></td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">·</td><td class="thumb off"></td></tr>
+        <tr><td class="e"></td><td class="thumb">·</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Layer 6: Fun ===== -->
+<div class="layer">
+  <div class="ltitle">Layer 6: Fun <span>(hold Del on row 4)</span></div>
+  <div class="halves">
+    <div class="hand left">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>F12</td><td>F7</td><td>F8</td><td>F9</td><td>PrtSc</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>F11</td><td>F4</td><td>F5</td><td>F6</td><td>ScrLk</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>F10</td><td>F1</td><td>F2</td><td>F3</td><td>Pause</td></tr>
+        <tr><td class="off"></td><td>·</td><td>·</td><td>·</td><td>Menu</td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb">Space</td><td class="thumb">·</td></tr>
+        <tr><td class="thumb">Tab</td><td class="e"></td></tr>
+      </table>
+    </div>
+    <div class="hand right">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td>Boot</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td class="off"></td><td>Shift</td><td>Ctrl</td><td>Alt</td><td>GUI</td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="off"></td><td class="off"></td><td class="off"></td><td>RAlt</td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="e"></td><td class="e"></td><td>·</td><td>·</td><td>·</td><td>·</td><td class="off"></td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb off"></td><td class="thumb off"></td></tr>
+        <tr><td class="e"></td><td class="thumb off"></td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Layer 7: Cmd ===== -->
+<div class="layer">
+  <div class="ltitle">Layer 7: Cmd <span>(hold left thumb3)</span></div>
+  <div class="halves">
+    <div class="hand left">
+      <table>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>⌘Q</td><td>⌘W</td><td>⌘⇧T</td><td>⌘R</td><td>⌘T</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>⌘A</td><td>⌘S</td><td>⌘⇧[</td><td>⌘⇧]</td><td>⌘Tab</td><td class="off"></td></tr>
+        <tr><td class="off"></td><td>⌘Z</td><td>⌘X</td><td>⌘C</td><td>⌘V</td><td>⌘`</td></tr>
+        <tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td></tr>
+      </table>
+      <table class="thumb-cluster">
+        <tr><td class="thumb off"></td><td class="thumb off"></td></tr>
+        <tr><td class="thumb off"></td><td class="e"></td></tr>
+        <tr><td class="thumb" style="font-size:6px">HOLD</td><td class="e"></td></tr>
+      </table>
+    </div>
+    <div class="hand right">
+      <table>
+        <tr><td class="off" colspan="7">right hand on mouse</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div class="note">
+  · = transparent (key from layer below) &nbsp;|&nbsp; <span style="background:#ddd;padding:0 3px">gray</span> = blocked &nbsp;|&nbsp; <b>bold</b> = home row priority<br>
+  HRM: A=Gui S=Alt D=Ctl F=Sft &nbsp;/&nbsp; J=Sft K=Ctl L=Alt ;=Gui &nbsp;|&nbsp;
+  Achordion + streak, 140ms tapping term &nbsp;|&nbsp;
+  Sym brackets: [ ] top, ( ) home, { } bottom<br>
+  Vertical combos: W+S → () &nbsp; E+D → {} &nbsp; R+F → [] &nbsp; (cursor between, any layer)
+</div>
+
+</body>
+</html>
